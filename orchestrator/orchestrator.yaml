@@ -1,0 +1,68 @@
+projects:
+  pricing_app:
+    url: https://github.com/grepx-support/grepx-pricing_app.git
+    branch: main
+    dependencies:
+      - grepx-dagster-framework-libs
+      - grepx-celery-framework-libs
+      - grepx-mongo-libs
+      - grepx-py-pg-libs
+      - grepx-orm-libs
+      - grepx-connection-registry
+      - grepx-prefect-framework-libs
+    servers:
+      - grepx-celery-server
+      - grepx-dagster-server
+
+dependencies:
+  grepx-connection-registry:
+    url: https://github.com/grepx-support/grepx-connection-registry.git
+    branch: main
+    path: connection_registry
+    requirements: true
+  grepx-dagster-framework-libs:
+    url: https://github.com/grepx-support/grepx-dagster-framework-libs.git
+    branch: main
+    path: dagster_framework
+    requirements: true
+
+  grepx-celery-framework-libs:
+    url: https://github.com/grepx-support/grepx-celery-framework-libs.git
+    branch: main
+    path: celery_framework
+    requirements: true
+
+  grepx-prefect-framework-libs:
+    url: https://github.com/grepx-support/grepx-prefect-framework-libs.git
+    branch: main
+    path: prefect_framework
+    requirements: true    
+
+  grepx-mongo-libs:
+    url: https://github.com/grepx-support/grepx-mongo-libs.git
+    branch: main
+    path: mongo_connection
+    requirements: true
+  py-pg-libs:
+    url: https://grepx-admin@bitbucket.org/grepx/py-pg-libs.git
+    branch: master
+    path: pg_libs
+    requirements: true
+  grepx-orm-libs:
+    url: https://github.com/grepx-support/grepx-orm-libs.git
+    branch: main
+    path: grepx-orm-libs
+    requirements: true
+
+servers:
+  grepx-celery-server:
+    url: https://github.com/grepx-support/grepx-celery-server.git
+    branch: main
+    path: celery_server
+    requirements: true
+    
+  grepx-dagster-server:
+    url: https://github.com/grepx-support/grepx-dagster-server.git
+    branch: main
+    path: dagster_server
+    requirements: true
